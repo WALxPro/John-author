@@ -4,11 +4,11 @@
  */
 export const LINKS = {
   retailers: {
-    amazon: "https://www.amazon.com/", // TODO: product URL
+    amazon: "https://www.amazon.com/HOPE-WOLF-Paranormal-John-Rhoads/dp/B0HSHZBMX1/ref=tmm_pap_swatch_0?_encoding=UTF8&dib_tag=se&dib=eyJ2IjoiMSJ9.oQVp5AosZi1iOitTKTzwASjs80tQjU7LCPHAyeQCQNPYuQQ_jXErJcUw0z0t89IndzpnlykS2scsolQ0pLBP9rNjLoMpw3Xie0pM-ZpRMqpwtOWiWxl1xqjnqvD6Mhq_x6tPb2WDhzaLx5vRqp4DCCNKXqdpexSTuoLQyIOy19UW2YnFOVwNQXnVP421WKYhl4liYb3xtZ1E8w1m_aM70NmOcIVadZt5dtVd1rfKv5c.hHmDyrfKc7ANhtW8if35bFjToRIhVVKtPSYg2S3lJOo&qid=1797614133&sr=1-1", // TODO: product URL
     appleBooks: "https://books.apple.com/", // TODO
     kobo: "https://www.kobo.com/", // TODO
     kindle: "https://www.amazon.com/kindle", // TODO
-    barnesNoble: "https://www.barnesandnoble.com/", // TODO
+    barnesNoble: "https://www.barnesandnoble.com/w/hope-for-the-wolf-john-rhoads/1152027143?ean=2940184886985",
   },
   social: {
     facebook: "https://www.facebook.com/", // TODO
@@ -24,7 +24,7 @@ export const LINKS = {
 
 export const RETAILERS = [
   { key: "amazon", label: "Amazon" },
- 
+  { key: "barnesNoble", label: "Barnes & Noble" },
 ];
 
 export const MARQUEE_RETAILERS = [

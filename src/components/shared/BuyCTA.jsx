@@ -19,6 +19,7 @@ export default function BuyCTA({
             <p className="lead mt-4">{text}</p>
             <div className="flex flex-wrap gap-4 mt-8 justify-center md:justify-start">
               <Button href={LINKS.retailers.amazon}>Buy on Amazon</Button>
+              <Button href={LINKS.retailers.barnesNoble}>Buy on Barnes &amp; Noble</Button>
               {secondary}
             </div>
           </div>

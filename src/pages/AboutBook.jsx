@@ -36,6 +36,7 @@ export default function AboutBook() {
       <PageHero coverBackdrop badge="Book One" eyebrow="A Paranormal Romance" title="Hope for the Wolf" sub="Blood, devotion and the unbreakable bond of the pack.">
         <div className="flex flex-wrap gap-4 justify-center mt-9" data-reveal>
           <Button href={LINKS.retailers.amazon}>Buy on Amazon</Button>
+          <Button href={LINKS.retailers.barnesNoble}>Buy on Barnes &amp; Noble</Button>
           <Button variant="ghost" onClick={scrollToExcerpt}>Read an Excerpt</Button>
         </div>
       </PageHero>

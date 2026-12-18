@@ -41,7 +41,10 @@ className={({ isActive }) =>
             </NavLink>
           ))}
         </nav>
-        <div className="mm-item"><Button href={LINKS.retailers.amazon} tabIndex={tab}>Buy on Amazon</Button></div>
+        <div className="mm-item">
+          <Button href={LINKS.retailers.amazon} tabIndex={tab}>Buy on Amazon</Button>
+          <Button href={LINKS.retailers.barnesNoble} tabIndex={tab}>Buy on Barnes &amp; Noble</Button>
+        </div>
       </div>
     </div>
   );

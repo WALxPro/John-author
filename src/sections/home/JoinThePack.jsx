@@ -32,6 +32,7 @@ export default function JoinThePack() {
             <div className="flex items-center gap-4 flex-wrap justify-center">
               <span className="join-or">or</span>
               <Button href={LINKS.retailers.amazon} variant="light">Buy on Amazon</Button>
+              <Button href={LINKS.retailers.barnesNoble} variant="light">Buy on Barnes &amp; Noble</Button>
             </div>
           </div>
         </div>

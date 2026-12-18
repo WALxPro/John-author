@@ -46,6 +46,7 @@ export default function BookTrailer() {
           <p className="trailer-note font-cinzel">The hunt begins with a single howl.</p>
           <div className="flex flex-wrap justify-center gap-4 mt-7">
             <Button href={LINKS.retailers.amazon}>Get the Book</Button>
+            <Button href={LINKS.retailers.barnesNoble}>Buy on Barnes &amp; Noble</Button>
             <Button to="/about-the-book" variant="ghost">Discover the Story</Button>
           </div>
         </div>

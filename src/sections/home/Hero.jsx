@@ -67,6 +67,7 @@ export default function Hero() {
             <p className="hero-tag text-lavender">{SITE.shortTagline}</p>
             <div className="hero-cta flex flex-wrap gap-4 justify-center lg:justify-start mt-9">
               <Button href={LINKS.retailers.amazon}>Buy on Amazon</Button>
+              <Button href={LINKS.retailers.barnesNoble}>Buy on Barnes &amp; Noble</Button>
               <Button to="/about-the-book" variant="ghost">About the Book</Button>
             </div>
           </div>
